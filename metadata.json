@@ -1,0 +1,8 @@
+{
+  "name": "ISRO DMSP Drishti Recon",
+  "description": "Agentic AI-powered multi-source disaster assessment, pixel-to-ground georeferencing, and emergency response coordination system aligned with ISRO's Disaster Management Support Programme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
